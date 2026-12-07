@@ -1,5 +1,0 @@
-{"timestamp": "2026-12-06T01:50:58.325930+00:00", "level": "INFO", "logger": "conftest", "message": "WebDriver created: chrome", "module": "conftest", "function": "driver", "line": 84}
-{"timestamp": "2026-12-06T01:50:58.326987+00:00", "level": "INFO", "logger": "core.base_page", "message": "Navigating to https://www.nykaa.com/", "module": "base_page", "function": "open", "line": 56}
-{"timestamp": "2026-12-06T01:52:08.861534+00:00", "level": "INFO", "logger": "pages.home_page", "message": "HomePage loaded", "module": "home_page", "function": "navigate", "line": 51}
-{"timestamp": "2026-12-06T01:52:18.996944+00:00", "level": "INFO", "logger": "utils.screenshot", "message": "Screenshot captured: reports/screenshots/FAIL_test_logo_is_present_20261206_015218.png", "module": "screenshot", "function": "capture_screenshot", "line": 40}
-{"timestamp": "2026-12-06T01:52:19.118868+00:00", "level": "INFO", "logger": "conftest", "message": "WebDriver quit", "module": "conftest", "function": "driver", "line": 94}
