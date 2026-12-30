@@ -2,11 +2,11 @@ INFO     conftest:conftest.py:84 WebDriver created: chrome
 INFO     core.base_page:base_page.py:56 Navigating to https://www.nykaa.com/
 INFO     pages.home_page:home_page.py:51 HomePage loaded
 INFO     pages.home_page:home_page.py:56 Searching for: 'vitamin c serum for oily skin'
-INFO     utils.screenshot:screenshot.py:40 Screenshot captured: reports/screenshots/FAIL_test_search_results_have_products_20261229_031319.png
+INFO     utils.screenshot:screenshot.py:40 Screenshot captured: reports/screenshots/FAIL_test_search_results_have_products_20261230_013159.png
 INFO     conftest:conftest.py:94 WebDriver quit
 INFO     conftest:conftest.py:84 WebDriver created: chrome
 INFO     core.base_page:base_page.py:56 Navigating to https://www.nykaa.com/
 INFO     pages.home_page:home_page.py:51 HomePage loaded
 INFO     pages.home_page:home_page.py:56 Searching for: 'vitamin c serum for oily skin'
-INFO     utils.screenshot:screenshot.py:40 Screenshot captured: reports/screenshots/FAIL_test_search_results_have_products_20261229_031453.png
+INFO     utils.screenshot:screenshot.py:40 Screenshot captured: reports/screenshots/FAIL_test_search_results_have_products_20261230_013333.png
 INFO     conftest:conftest.py:94 WebDriver quit
