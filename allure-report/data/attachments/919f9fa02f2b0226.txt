@@ -1,2 +1,0 @@
-{"timestamp": "2027-01-01T01:31:16.909904+00:00", "level": "INFO", "logger": "conftest", "message": "WebDriver created: chrome", "module": "conftest", "function": "driver", "line": 84}
-{"timestamp": "2027-01-01T01:31:20.024105+00:00", "level": "INFO", "logger": "conftest", "message": "WebDriver quit", "module": "conftest", "function": "driver", "line": 94}
